@@ -1,0 +1,10 @@
+[Unit]
+Description=ECD Waste Management Database Backup
+After=network.target
+
+[Service]
+Type=oneshot
+User=www-data
+WorkingDirectory=/var/www/waste-management-database/backend
+EnvironmentFile=/var/www/waste-management-database/.env
+ExecStart=/var/www/waste-management-database/venv/bin/python manage.py run_backup --type=automatic

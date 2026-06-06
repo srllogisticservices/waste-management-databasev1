@@ -1,0 +1,15 @@
+[Unit]
+Description=ECD Waste Management Gunicorn
+After=network.target mysql.service
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/waste-management-database/backend
+EnvironmentFile=/var/www/waste-management-database/.env
+ExecStart=/var/www/waste-management-database/venv/bin/gunicorn -c ../deploy/gunicorn.conf.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

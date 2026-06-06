@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="ECD logo">
+  <defs>
+    <linearGradient id="ecd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#157347"/>
+      <stop offset="100%" stop-color="#20c997"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#ecd-bg)"/>
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.9"/>
+  <path d="M60 24 C44 42 36 54 36 68 C36 80 46 90 60 90 C74 90 84 80 84 68 C84 54 76 42 60 24 Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M60 34 C50 48 46 58 46 68 C46 76 52 82 60 82 C68 82 74 76 74 68 C74 58 70 48 60 34 Z" fill="#157347"/>
+  <text x="60" y="72" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">ECD</text>
+</svg>
